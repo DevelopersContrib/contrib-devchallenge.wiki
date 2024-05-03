@@ -1,7 +1,9 @@
 # Project Brief: DevChallenge Excalibur Project
 
 ## Overview
-The Excalibur Project is an ambitious initiative designed to reinvent the way developers collaborate and share knowledge across various domains, using Next.js as the foundation. This project aims to create a dynamic, scalable, and innovative set of templates that evolve through community contributions and integrate seamlessly with premium domains.
+The Excalibur Project is an ambitious initiative designed to reinvent the way developers collaborate and share knowledge across various domains, using Next.js as the foundation. This project aims to create a dynamic, scalable, and innovative set of templates that evolve through community contributions and integrate seamlessly with premium domains and with our central intelligence, VNOC. 
+
+
 
 ## Objectives
 - **Innovate Collaboration:** Foster a platform where developers can easily contribute, update, and maintain various aspects of web projects.
