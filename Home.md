@@ -29,6 +29,11 @@ The Excalibur Project is an ambitious initiative designed to reinvent the way de
   - Modern aesthetic that aligns with current design trends.
   - Intuitive navigation and layout for ease of use.
 
+### Priority Verticals:
+* Travel
+* Developer
+* Challenge
+
 ### Community Interaction:
   - Mechanisms for users to submit feedback directly through the template.
   - Tools for community members to contribute code, documentation, and other resources.
