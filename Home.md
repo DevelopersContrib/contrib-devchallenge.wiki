@@ -38,12 +38,6 @@ The Excalibur Project is an ambitious initiative designed to reinvent the way de
 - **Beta Versions:** Early versions of the templates for community testing and feedback.
 - **Final Product:** Fully functional, tested, and community-approved templates ready for public release.
 
-## Timeline
-- **Kickoff and Planning:** [Start Date]
-- **Development Phases:** [Detailed breakdown of phases]
-- **Testing and Feedback:** [Testing period]
-- **Launch:** [Launch date]
-
 ## Budget
 - **Resource Allocation:** Details on how resources will be distributed among project tasks.
 
