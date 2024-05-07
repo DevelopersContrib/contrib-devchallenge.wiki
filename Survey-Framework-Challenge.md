@@ -20,14 +20,14 @@ We value innovation and creativity in our approach to technology and development
 
 ### Suggested Technologies
 
-- **Frontend**: React.js, Vue.js, Angular, or any framework that supports dynamic content management.
+- **Frontend**: Nextjs, React.js, Vue.js, Angular, or any framework that supports dynamic content management.
 - **Backend**: Node.js, Django, Flask, Ruby on Rails, or other robust backend frameworks.
 - **Database**: MongoDB, PostgreSQL, MySQL, or other databases as per the project requirements.
-- **APIs and Integration**: Utilize third-party APIs for enhanced functionality.
+- **APIs and Integration**: Utilize third-party APIs for enhanced functionality. We will set you up with your developer api for this project.
 
 ## Contribution Guidelines
 
-- **Repository Setup**: You may choose to create your own GitHub repository. Please grant access to [Your GitHub Organization] to allow for review and collaboration.
+- **Repository Setup**: You may choose to create your own GitHub repository. Please grant access to DevelopersContrib (Github Org) to allow for review and collaboration.
 - **Development Process**:
   - Start with a basic, non-personalized template that can evolve as contributions accumulate.
   - Ensure the framework is adaptable and can scale as more features and customizations are added.
@@ -42,9 +42,9 @@ We value innovation and creativity in our approach to technology and development
 ## Communication and Support
 
 - **Communication Channels**:
-  - **Skype**: [Your Skype ID]
-  - **Email**: [Your Email Address]
-- **GitHub Repository**: Feel free to create your own and invite [Your GitHub Organization].
+  - **Skype**: bizmaida
+  - **Email**: maida@vnoc.com
+
 
 ## Project Timeline
 
