@@ -14,6 +14,32 @@ The goal of this project is to develop a dynamic and scalable survey framework t
 - **StudentSurvey.com**: Obtain insights from students on educational environments.
 - **CoinSurvey.com**: Capture trends and opinions from the crypto community.
 
+## Features
+### Dynamic Form Building
+* Utilize FormBricks for intuitive form creation.
+* Support various form inputs and controls.
+
+### Scalable Survey Management
+* Implement a headless CMS (e.g., Strapi, Directus) for efficient template and submission management.
+* Ensure data scalability.
+
+### Community Contribution System
+* Enable users to contribute via VNOC's eServices api
+* Support code contributions for system enhancement.
+
+### REST API Integration
+* Develop and document RESTful APIs for system connectivity.
+
+### User Authentication and Access Control
+* Implement secure authentication and role-based access control.
+
+### Analytics and Reporting Tools
+* Provide tools for data analysis and custom report generation.
+
+### Mobile Responsiveness
+* Ensure functionality across devices.
+
+
 
 ## Milestones
 ### Milestone 1: Initial Setup and Core Development
@@ -22,6 +48,11 @@ The goal of this project is to develop a dynamic and scalable survey framework t
 **Tasks:**
 * Set up the project repository and development environments.
 * Integrate FormBricks with the CMS.
+* Develop a simple frontend showing data from VNOC api : 
+1. domain logo, 
+2. domain title,(also in meta)
+3. domain description (also in meta)
+4. domain eservices/tasks
 * Develop the basic survey creation and distribution modules.
 
 Estimated Hours: 25 hours
