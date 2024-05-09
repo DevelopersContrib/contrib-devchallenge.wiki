@@ -18,6 +18,7 @@ The goal of this project is to develop a dynamic and scalable survey framework t
 ## Milestones
 ### Milestone 1: Initial Setup and Core Development
 **Objective: Set up the foundational technology stack, integrate FormBricks, and develop basic survey functionalities.**
+
 **Tasks:**
 * Set up the project repository and development environments.
 * Integrate FormBricks with the CMS.
