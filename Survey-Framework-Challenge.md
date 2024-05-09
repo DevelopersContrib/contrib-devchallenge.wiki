@@ -24,6 +24,8 @@ The goal of this project is to develop a dynamic and scalable survey framework t
 * Integrate FormBricks with the CMS.
 * Develop the basic survey creation and distribution modules.
 
+Estimated Hours: 25 hours
+
 ### Milestone 2: Enhancement of Interactive Features and Community Features
 **Objective: Extend the platform's capabilities with advanced features and enable community contributions.**
 
@@ -31,6 +33,8 @@ The goal of this project is to develop a dynamic and scalable survey framework t
 * 1. Develop advanced form components and logic.
 * 1. Establish community contribution mechanisms for templates and code.
 * 1. Create and document comprehensive RESTful APIs.
+
+Estimated Hours: 25 hours
 
 ### Milestone 3: Testing, Optimization, and Deployment
 **Objective: Perform comprehensive testing, optimize for performance, and prepare for public deployment.**
@@ -40,6 +44,8 @@ The goal of this project is to develop a dynamic and scalable survey framework t
 * Optimize system performance based on test results.
 * Deploy the application on AWS and perform final pre-launch checks.
 
+Estimated Hours: 15 hours
+
 ### Milestone 4: Post-Launch Support and Scaling
 **Objective: Provide ongoing support, collect user feedback, and integrate new features based on community input.**
 
@@ -48,6 +54,7 @@ The goal of this project is to develop a dynamic and scalable survey framework t
 * Regularly update the platform with new features and improvements.
 * Provide continuous support and training for system users.
 
+Estimated Hours: 15 hours
 
 
 
