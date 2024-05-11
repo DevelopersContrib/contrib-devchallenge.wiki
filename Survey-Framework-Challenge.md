@@ -47,7 +47,10 @@ The goal of this project is to develop a dynamic and scalable survey framework t
 
 **Tasks:**
 * Set up the project repository and development environments.
-* Integrate FormBricks with the CMS.
+* Integrate an open source form plugin to your chosen CMS (Ideas : Liveblocks, Sanity, Payload)
+--* FormBricks or 
+--* Formik
+
 * Develop a simple frontend showing data from VNOC api : 
 1. domain logo, 
 2. domain title,(also in meta)
